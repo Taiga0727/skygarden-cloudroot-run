@@ -11,20 +11,23 @@
 ```text
 (repo)
 ├── README-FOR-FRIEND.md      ไฟล์นี้ (ไม่ส่ง)
-├── Skygarden-Project/        ข้อ 1 โค้ดทั้งหมด + ข้อ 2 README.md
-├── 03-Dataset/               ข้อ 3 (เกมนี้ไม่มี dataset มีไฟล์อธิบายไว้)
-└── 07-References/            ข้อ 7 รายการเอกสารอ้างอิง (README.md) ไฟล์ PDF ไม่ได้อยู่บน GitHub (ติดลิขสิทธิ์) อยู่ในเครื่องคนรวมงาน
+└── Skygarden-Project/        งานที่ส่งทั้งหมดอยู่ในโฟลเดอร์นี้
+    ├── README.md             ข้อ 2 คู่มืออธิบายการทำงาน
+    ├── src/ test/ resources/ tools/ build.ps1 skygarden.jar   ข้อ 1 โค้ดทั้งหมด
+    ├── docs/                 UML.md, UI-DESIGN.md, images/ (ข้อ 8 บางส่วน)
+    ├── dataset/              ข้อ 3 (เกมนี้ไม่มี dataset มีไฟล์อธิบายไว้)
+    └── references/           ข้อ 7 รายการเอกสารอ้างอิง (README.md) ไฟล์ PDF ไม่ได้อยู่บน GitHub (ติดลิขสิทธิ์) อยู่ในเครื่องคนรวมงาน
 ```
 
 | ข้อ | สิ่งที่ต้องส่ง | สถานะ |
 | --- | --- | --- |
 | 1 | ไฟล์โค้ดทั้งหมด | มีแล้ว `Skygarden-Project/` (ไม่มี AI จึงไม่มีไฟล์โมเดล) |
 | 2 | README อธิบายการทำงาน | มีแล้ว `Skygarden-Project/README.md` |
-| 3 | Dataset | มีไฟล์อธิบายว่าไม่มี `03-Dataset/README.md` |
+| 3 | Dataset | มีไฟล์อธิบายว่าไม่มี `Skygarden-Project/dataset/README.md` |
 | 4 | รูปเล่ม (.doc + .pdf) | **ยังไม่มี** กำลังทำ (ใช้ส่วนที่ 3 ด้านล่างช่วยได้) |
 | 5 | ไฟล์นำเสนอ (.ppt + .pdf) | **ยังไม่มี** |
 | 6 | คลิปนำเสนอ + demo (.mp4) | **ยังไม่มี** |
-| 7 | เปเปอร์/เอกสารอ้างอิง | มีแล้ว `07-References/` |
+| 7 | เปเปอร์/เอกสารอ้างอิง | มีแล้ว `Skygarden-Project/references/` |
 | 8 | รูปภาพทั้งหมดขนาดเต็ม | มีบางส่วน: `Skygarden-Project/docs/images/` (class diagram + screenshot 4 รูป) ภาพอื่นที่ใช้ในเล่มให้เพิ่มตอนทำเล่ม |
 
 ## ส่วนที่ 1: วิธีเปิดเล่นและทดสอบเกม (สำหรับทดลองเล่น + แคปภาพลงเล่ม)
@@ -111,7 +114,7 @@ java -jar .\skygarden.jar
 ## ส่วนที่ 3: Prompt สำเร็จรูปสำหรับโยนให้ AI ช่วยทำรูปเล่มส่งอาจารย์
 
 **วิธีใช้:**
-1. ให้ AI เข้าถึงไฟล์ทั้ง repo ถ้าทำได้ (เช่นลิงก์ GitHub, หรือ Claude/ChatGPT ที่อ่านโฟลเดอร์ได้) ถ้าทำไม่ได้ให้อัปโหลดอย่างน้อย: ไฟล์นี้, `Skygarden-Project/README.md`, `Skygarden-Project/docs/UML.md`, `Skygarden-Project/docs/UI-DESIGN.md`, `Skygarden-Project/docs/images/class-diagram.png`, `03-Dataset/README.md`, `07-References/README.md` และไฟล์ `.java` ทั้งหมดใน `Skygarden-Project/src/skygarden/` กับ `Skygarden-Project/test/skygarden/`
+1. ให้ AI เข้าถึงไฟล์ทั้ง repo ถ้าทำได้ (เช่นลิงก์ GitHub, หรือ Claude/ChatGPT ที่อ่านโฟลเดอร์ได้) ถ้าทำไม่ได้ให้อัปโหลดอย่างน้อย: ไฟล์นี้, `Skygarden-Project/README.md`, `Skygarden-Project/docs/UML.md`, `Skygarden-Project/docs/UI-DESIGN.md`, `Skygarden-Project/docs/images/class-diagram.png`, `Skygarden-Project/dataset/README.md`, `Skygarden-Project/references/README.md` และไฟล์ `.java` ทั้งหมดใน `Skygarden-Project/src/skygarden/` กับ `Skygarden-Project/test/skygarden/`
 2. ก๊อปปี้ Prompt ด้านล่างไปวางทั้งก้อน
 3. ตรวจทุกจุดที่ AI เขียนว่า `[ต้องเติม: ...]` แล้วเติมด้วยข้อมูลจริงของกลุ่ม (ชื่อสมาชิก รหัส ภาพที่แคปเอง ผลที่รันเอง)
 
@@ -123,7 +126,7 @@ java -jar .\skygarden.jar
 กฎที่ต้องทำตามทุกข้อ:
 
 ขั้นที่ 1 อ่านก่อนเขียน
-1. อ่านไฟล์ที่ได้รับให้ครบทุกไฟล์ก่อนเริ่มเขียน ได้แก่ README-FOR-FRIEND.md, Skygarden-Project/README.md, docs/UML.md, docs/UI-DESIGN.md, ภาพ class diagram, 03-Dataset/README.md, 07-References/README.md, ไฟล์ .java ทุกไฟล์ใน src/skygarden และ test/skygarden
+1. อ่านไฟล์ที่ได้รับให้ครบทุกไฟล์ก่อนเริ่มเขียน ได้แก่ README-FOR-FRIEND.md, Skygarden-Project/README.md, docs/UML.md, docs/UI-DESIGN.md, ภาพ class diagram, dataset/README.md, references/README.md, ไฟล์ .java ทุกไฟล์ใน src/skygarden และ test/skygarden
 2. ถ้าไฟล์ใดในรายการนี้ไม่ได้แนบมาหรือเปิดไม่ได้ ให้บอกชื่อไฟล์นั้นก่อน และห้ามเดาเนื้อหาของไฟล์นั้น
 
 ขั้นที่ 2 ตรวจว่าอะไรมีแล้ว อะไรยังไม่มี (ส่งผลขั้นนี้ให้ดูก่อนเขียนเล่ม)
@@ -136,13 +139,13 @@ java -jar .\skygarden.jar
 7. ผลการทดสอบ: ใช้เฉพาะเทสต์ที่มีจริงใน test/skygarden/GameAcceptance.java (9 กลุ่มที่เรียกใน main) และผลลัพธ์ตามที่ README-FOR-FRIEND.md ส่วนที่ 1 ข้อ 7 บันทึกไว้ ตารางผลทดสอบให้เขียนจากเงื่อนไขใน check(...) ของแต่ละกลุ่ม ห้ามเพิ่มเทสต์ที่ไม่มี
 8. ตัวอย่างโค้ดในเล่ม: คัดลอกจากไฟล์จริงเท่านั้น ระบุชื่อไฟล์และชื่อเมธอดทุกครั้ง ห้ามเขียนโค้ดใหม่หรือย่อจนความหมายเปลี่ยน
 9. ภาพ: อ้างเฉพาะไฟล์ภาพที่มีจริงใน Skygarden-Project/docs/images/ (class-diagram.png และ screenshots/ 4 ไฟล์) ภาพอื่นที่ควรมี (เช่น หน้าจอแต่ละ Act, หน้าแพ้, ผลรันเทสต์) ให้เขียนตำแหน่งว่า [ภาพ: ต้องแคปเพิ่ม - อธิบายว่าแคปหน้าไหน]
-10. เอกสารอ้างอิง: ใช้เฉพาะรายการใน 07-References/README.md และอ้างตรงตามที่เขียนไว้ว่าแต่ละรายการเกี่ยวกับส่วนไหนของโค้ด ห้ามเพิ่มเอกสารอ้างอิงที่ไม่มีในรายการ
+10. เอกสารอ้างอิง: ใช้เฉพาะรายการใน references/README.md และอ้างตรงตามที่เขียนไว้ว่าแต่ละรายการเกี่ยวกับส่วนไหนของโค้ด ห้ามเพิ่มเอกสารอ้างอิงที่ไม่มีในรายการ
 11. หลัก OOP และ UML ให้อธิบายตามที่โค้ดทำจริง: Encapsulation, Inheritance (Actor -> Enemy -> BossEnemy -> บอส 3 ตัว), Polymorphism (List<Enemy>, sprite()), Abstraction (interface Stompable), การแบ่ง Model/View/Controller และ Template Method ใน BossEnemy ถ้าจะบอกข้อจำกัด ให้ใช้ข้อจำกัดที่มีจริง เช่น ฉากเปิดตัวบอสใน GameUi ยังเลือกภาพด้วย instanceof
 12. ถ้าไม่แน่ใจข้อมูลใด ให้ถามก่อน อย่าเขียนให้ฟังดูน่าเชื่อถือโดยไม่มีที่มา
 
 โครงเล่ม 5 บท:
 - บทที่ 1 บทนำ: ที่มาและความสำคัญ, วัตถุประสงค์, ขอบเขตของระบบ (4 ภูมิประเทศ, 3 บอส, คัตซีน, ระบบเสียง, หลัก OOP), ประโยชน์ที่คาดว่าจะได้รับ
-- บทที่ 2 ทฤษฎีและเทคโนโลยีที่เกี่ยวข้อง: Java 17 และ Swing/AWT, OOP 4 หลัก, game loop แบบ fixed timestep, การชนแบบ AABB และ swept, state machine, MVC, Template Method (อ้างอิงจาก 07-References เท่านั้น)
+- บทที่ 2 ทฤษฎีและเทคโนโลยีที่เกี่ยวข้อง: Java 17 และ Swing/AWT, OOP 4 หลัก, game loop แบบ fixed timestep, การชนแบบ AABB และ swept, state machine, MVC, Template Method (อ้างอิงจาก references เท่านั้น)
 - บทที่ 3 การวิเคราะห์และออกแบบระบบ: สถาปัตยกรรม (Model/View/Controller), class diagram (ใช้ภาพ class-diagram.png และอธิบายตาม docs/UML.md), การออกแบบด่าน 4 Biomes และลานบอส 3 ตัว, ระบบเสียง SoundEngine, การออกแบบ GUI/HUD (จาก docs/UI-DESIGN.md)
 - บทที่ 4 ผลการดำเนินงานและการทดสอบ: หน้าจอการทำงานหลัก (วางภาพที่มีจริง และใส่ [ภาพ: ต้องแคปเพิ่ม] ตรงที่ยังไม่มี), ตัวอย่างโค้ดที่แสดง OOP แต่ละหลัก, ตารางผลการทดสอบตามกฎข้อ 7
 - บทที่ 5 สรุปผลและข้อเสนอแนะ: สรุปตามวัตถุประสงค์, ปัญหาและแนวทางแก้ไข ([ต้องเติม] ถ้าไม่มีข้อมูลในไฟล์), แนวทางพัฒนาต่อ

@@ -89,6 +89,8 @@ Skygarden-Project/
 │   └── images/
 │       ├── class-diagram.svg / .png   แผนภาพคลาสครบ 35 คลาส
 │       └── screenshots/               ภาพหน้าจอเกม
+├── dataset/               เกมนี้ไม่มี dataset (README.md อธิบายว่าข้อมูลที่เกมใช้อยู่ตรงไหน)
+├── references/            รายการเอกสารอ้างอิง (README.md) + ไฟล์ PDF ของเอกสารที่ดาวน์โหลดได้
 └── tools/                 สคริปต์ Python (Pillow) ที่ใช้ตัดและจัดภาพ sprite ตอนเตรียมไฟล์ใน resources/
                            (ต้องมีภาพต้นฉบับในโฟลเดอร์ art/originals ซึ่งไม่ได้รวมมาด้วย ไม่จำเป็นต่อการเล่นหรือคอมไพล์)
 ```
