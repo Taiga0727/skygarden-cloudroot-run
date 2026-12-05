@@ -1,0 +1,386 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2420" height="1730" viewBox="0 0 2420 1730">
+<rect width="2420" height="1730" fill="#fbfaf6"/>
+<rect x="10" y="8" width="2400" height="212" rx="10" fill="none" stroke="#b9c7c0" stroke-dasharray="3 5"/>
+<text x="2398.0" y="30.0" font-family="Segoe UI, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="end" fill="#5f7a70">Controller &amp; View (Swing)</text>
+<rect x="10" y="232" width="2400" height="1490" rx="10" fill="none" stroke="#b9c7c0" stroke-dasharray="3 5"/>
+<text x="2398.0" y="254.0" font-family="Segoe UI, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="end" fill="#5f7a70">Model: game data and rules (no Swing)</text>
+<polyline points="879.5,900.0 879.5,860.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="1564.5,900.0 1564.5,860.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="879.5,860.0 1564.5,860.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="1316.5,860.0 1316.5,826.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="1316.5,812.0 1310.4,824.6 1322.6,824.6" fill="#fff" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="998.5,1260.0 998.5,1225.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="1205.5,1260.0 1205.5,1225.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="1412.5,1260.0 1412.5,1225.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="1619.5,1260.0 1619.5,1225.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="1826.5,1260.0 1826.5,1225.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="2082.5,1260.0 2082.5,1225.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="998.5,1225.0 2082.5,1225.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="1564.5,1225.0 1564.5,1198.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="1564.5,1184.0 1558.4,1196.6 1570.6,1196.6" fill="#fff" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="1875.5,1570.0 1875.5,1540.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="2082.5,1570.0 2082.5,1540.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="2289.5,1570.0 2289.5,1540.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="1875.5,1540.0 2289.5,1540.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="2082.5,1540.0 2082.5,1526.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="2082.5,1512.0 2076.4,1524.6 2088.6,1524.6" fill="#fff" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="156.0,122.0 230.0,122.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="220.0,117.5 230.0,122.0 220.0,126.5" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="185.0" y="116.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#5a4a2a">creates</text>
+<polyline points="554.0,76.0 620.0,76.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="554.0,76.0 561.0,79.8 570.0,76.0 561.0,72.2" fill="#33414a" stroke="#33414a"/>
+<polyline points="554.0,120.0 620.0,120.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="554.0,120.0 561.0,123.8 570.0,120.0 561.0,116.2" fill="#33414a" stroke="#33414a"/>
+<polyline points="554.0,164.0 620.0,164.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="554.0,164.0 561.0,167.8 570.0,164.0 561.0,160.2" fill="#33414a" stroke="#33414a"/>
+<polyline points="424.4,60.0 424.4,30.0 1600.0,30.0 1600.0,76.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="424.4,60.0 428.2,53.0 424.4,44.0 420.6,53.0" fill="#33414a" stroke="#33414a"/>
+<polyline points="521.6,60.0 521.6,46.0 860.0,46.0 860.0,60.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="521.6,60.0 525.4,53.0 521.6,44.0 517.8,53.0" fill="#33414a" stroke="#33414a"/>
+<polyline points="1370.0,110.0 1440.0,110.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="1430.0,105.5 1440.0,110.0 1430.0,114.5" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="780.0,120.0 731.0,120.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="741.0,124.5 731.0,120.0 741.0,115.5" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="392.0,184.0 392.0,300.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="392.0,184.0 388.2,191.0 392.0,200.0 395.8,191.0" fill="#33414a" stroke="#33414a"/>
+<text x="398.0" y="200.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">1</text>
+<text x="398.0" y="294.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">1</text>
+<polyline points="797.7,184.0 797.7,300.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="802.2,290.0 797.7,300.0 793.2,290.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="761.7" y="242.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#5a4a2a">reads</text>
+<polyline points="1465.0,168.0 1465.0,260.0 850.0,260.0 850.0,300.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="854.5,290.0 850.0,300.0 845.5,290.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="1157.5" y="255.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#5a4a2a">reads</text>
+<polyline points="675.0,300.0 675.0,180.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="670.5,190.0 675.0,180.0 679.5,190.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="681.0" y="270.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#5a4a2a">queues Sfx ids</text>
+<polyline points="871.0,316.0 930.0,316.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="871.0,316.0 878.0,319.8 887.0,316.0 878.0,312.2" fill="#33414a" stroke="#33414a"/>
+<polyline points="871.0,356.0 930.0,356.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="871.0,356.0 878.0,359.8 887.0,356.0 878.0,352.2" fill="#33414a" stroke="#33414a"/>
+<polyline points="871.0,396.0 930.0,396.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="871.0,396.0 878.0,399.8 887.0,396.0 878.0,392.2" fill="#33414a" stroke="#33414a"/>
+<polyline points="871.0,436.0 930.0,436.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="871.0,436.0 878.0,439.8 887.0,436.0 878.0,432.2" fill="#33414a" stroke="#33414a"/>
+<text x="896.0" y="432.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">0..*</text>
+<polyline points="871.0,480.0 930.0,480.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="871.0,480.0 878.0,483.8 887.0,480.0 878.0,476.2" fill="#33414a" stroke="#33414a"/>
+<text x="896.0" y="476.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">0..1</text>
+<polyline points="357.0,488.0 357.0,520.0 191.5,520.0 191.5,560.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="357.0,488.0 353.2,495.0 357.0,504.0 360.8,495.0" fill="#33414a" stroke="#33414a"/>
+<text x="363.0" y="506.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">1</text>
+<text x="197.5" y="554.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">1</text>
+<polyline points="546.4,488.0 546.4,880.0 580.0,880.0 580.0,900.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="546.4,488.0 542.6,495.0 546.4,504.0 550.2,495.0" fill="#33414a" stroke="#33414a"/>
+<text x="552.4" y="506.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">1</text>
+<text x="586.0" y="894.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">1</text>
+<polyline points="654.6,488.0 654.6,600.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="659.1,590.0 654.6,600.0 650.1,590.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="660.6" y="548.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#5a4a2a">uses</text>
+<polyline points="40.0,622.0 22.0,622.0 22.0,910.0 40.0,910.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="30.0,905.5 40.0,910.0 30.0,914.5" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="50.0" y="836.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#5a4a2a">act start columns</text>
+<polyline points="343.0,646.8 500.0,646.8 500.0,1130.0 1350.0,1130.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="343.0,646.8 350.0,650.6 359.0,646.8 350.0,643.0" fill="#33414a" stroke="#33414a"/>
+<text x="351.0" y="640.8" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">1</text>
+<text x="1314.0" y="1124.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">0..*</text>
+<polyline points="1052.0,654.0 1200.0,654.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="1190.0,649.5 1200.0,654.0 1190.0,658.5" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="1102.0" y="648.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#5a4a2a">move()</text>
+<polyline points="1037.0,600.0 1037.0,540.0 1600.0,540.0 1600.0,560.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="1604.5,550.0 1600.0,560.0 1595.5,550.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="1318.5" y="535.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#5a4a2a">stomp()</text>
+<polyline points="707.6,708.0 707.6,900.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="712.1,890.0 707.6,900.0 703.1,890.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="713.6" y="804.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#5a4a2a">takeDamage()</text>
+<polyline points="1200.0,764.0 1114.0,764.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="1124.0,768.5 1114.0,764.0 1124.0,759.5" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="1131.0" y="756.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#5a4a2a">bounds()</text>
+<polyline points="1694.5,900.0 1694.5,668.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polygon points="1694.5,668.0 1688.4,680.6 1700.6,680.6" fill="#fff" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="1779.0,1040.0 1840.0,1040.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="1830.0,1035.5 1840.0,1040.0 1830.0,1044.5" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="1787.5" y="1034.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#5a4a2a">sprite()</text>
+<polyline points="1779.0,920.0 1900.0,920.0 1900.0,520.0 1060.0,520.0 1060.0,396.0 1026.0,396.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="1036.0,400.5 1026.0,396.0 1036.0,391.5" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="1480.0" y="515.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#5a4a2a">fires projectiles</text>
+<polyline points="82.4,684.0 82.4,715.0 82.0,715.0 82.0,740.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="82.4,684.0 78.6,691.0 82.4,700.0 86.3,691.0" fill="#33414a" stroke="#33414a"/>
+<text x="86.0" y="736.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">0..*</text>
+<polyline points="170.3,684.0 170.3,715.0 181.0,715.0 181.0,740.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="170.3,684.0 166.5,691.0 170.3,700.0 174.1,691.0" fill="#33414a" stroke="#33414a"/>
+<text x="185.0" y="736.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">0..*</text>
+<polyline points="255.1,684.0 255.1,715.0 287.5,715.0 287.5,740.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="255.1,684.0 251.3,691.0 255.1,700.0 259.0,691.0" fill="#33414a" stroke="#33414a"/>
+<text x="291.5" y="736.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">1..*</text>
+<polyline points="336.9,684.0 336.9,715.0 410.0,715.0 410.0,740.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="336.9,684.0 333.1,691.0 336.9,700.0 340.8,691.0" fill="#33414a" stroke="#33414a"/>
+<text x="414.0" y="736.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#5a4a2a">0..*</text>
+<rect x="60" y="106" width="96" height="32" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="108.0" y="130.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">Skygarden</text>
+<rect x="230" y="60" width="324" height="124" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="392.0" y="84.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">GamePanel</text>
+<line x1="230" y1="88" x2="554" y2="88" stroke="#1d1c2a" stroke-width="1"/>
+<text x="238.0" y="104.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- level : Level</text>
+<text x="238.0" y="120.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- page : Page</text>
+<line x1="230" y1="132" x2="554" y2="132" stroke="#1d1c2a" stroke-width="1"/>
+<text x="238.0" y="148.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- handleKey(code : int) : void</text>
+<text x="238.0" y="164.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- pulse() : void</text>
+<text x="238.0" y="180.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a"># paintComponent(graphics : Graphics) : void</text>
+<rect x="620" y="60" width="127" height="32" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="683.5" y="84.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">SpriteAnimator</text>
+<rect x="620" y="104" width="111" height="32" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="675.5" y="128.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">GameImages</text>
+<rect x="620" y="148" width="110" height="32" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="675.0" y="172.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">SoundEngine</text>
+<rect x="780" y="60" width="590" height="124" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="1075.0" y="84.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">SceneRenderer</text>
+<line x1="780" y1="88" x2="1370" y2="88" stroke="#1d1c2a" stroke-width="1"/>
+<text x="788.0" y="104.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- images : GameImages</text>
+<text x="788.0" y="120.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- ui : GameUi</text>
+<line x1="780" y1="132" x2="1370" y2="132" stroke="#1d1c2a" stroke-width="1"/>
+<text x="788.0" y="148.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ drawRun(canvas : Graphics2D, level : Level, playerFrame : int) : void</text>
+<text x="788.0" y="164.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ drawIntroCutscene(canvas : Graphics2D, level : Level, cutsceneTick : int) : void</text>
+<text x="788.0" y="180.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- drawEnemy(canvas : Graphics2D, enemy : Enemy, camera : int) : void</text>
+<rect x="1440" y="76" width="499" height="92" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="1689.5" y="100.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">GameUi</text>
+<line x1="1440" y1="104" x2="1939" y2="104" stroke="#1d1c2a" stroke-width="1"/>
+<line x1="1440" y1="116" x2="1939" y2="116" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1448.0" y="132.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ buttons(page : Page, level : Level) : List&lt;Button&gt;</text>
+<text x="1448.0" y="148.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ draw(canvas : Graphics2D, page : Page, level : Level,</text>
+<text x="1448.0" y="164.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">      selected : int, titleArtwork : boolean, muted : boolean) : void</text>
+<rect x="330" y="300" width="541" height="188" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="600.5" y="324.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">Level</text>
+<line x1="330" y1="328" x2="871" y2="328" stroke="#1d1c2a" stroke-width="1"/>
+<text x="338.0" y="344.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- course : CourseLayout</text>
+<text x="338.0" y="360.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- player : Player</text>
+<text x="338.0" y="376.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- enemies : List&lt;Enemy&gt;</text>
+<text x="338.0" y="392.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- continues : int</text>
+<line x1="330" y1="404" x2="871" y2="404" stroke="#1d1c2a" stroke-width="1"/>
+<text x="338.0" y="420.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ update(direction : int, jumpPressed : boolean, jumpHeld : boolean) : void</text>
+<text x="338.0" y="436.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ continueFromCheckpoint() : boolean</text>
+<text x="338.0" y="452.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ activeBoss() : BossEnemy</text>
+<text x="338.0" y="468.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ score() : int</text>
+<text x="338.0" y="484.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ rank() : String</text>
+<rect x="930" y="300" width="107" height="32" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="983.5" y="324.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">CourseGoals</text>
+<rect x="930" y="340" width="104" height="32" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="982.0" y="364.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">GravityGate</text>
+<rect x="930" y="380" width="96" height="32" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="978.0" y="404.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">SporeField</text>
+<rect x="930" y="420" width="100" height="32" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="980.0" y="444.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">VisualEffect</text>
+<rect x="930" y="456" width="114" height="48" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="987.0" y="476.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1d1c2a">«record»</text>
+<text x="987.0" y="494.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">StompImpact</text>
+<rect x="40" y="560" width="303" height="124" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="191.5" y="584.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">CourseLayout</text>
+<line x1="40" y1="588" x2="343" y2="588" stroke="#1d1c2a" stroke-width="1"/>
+<text x="48.0" y="604.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- tiles : boolean[][]</text>
+<text x="48.0" y="620.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- enemies : List&lt;Enemy&gt;</text>
+<line x1="40" y1="632" x2="343" y2="632" stroke="#1d1c2a" stroke-width="1"/>
+<text x="48.0" y="648.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ tile(row : int, column : int) : boolean</text>
+<text x="48.0" y="664.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ enemies() : List&lt;Enemy&gt;</text>
+<text x="48.0" y="680.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ bosses() : List&lt;BossEnemy&gt;</text>
+<rect x="40" y="740" width="84" height="32" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="82.0" y="764.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">Pickup</text>
+<rect x="134" y="740" width="94" height="32" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="181.0" y="764.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">SpringPad</text>
+<rect x="238" y="740" width="99" height="48" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="287.5" y="760.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1d1c2a">«record»</text>
+<text x="287.5" y="778.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">Checkpoint</text>
+<rect x="347" y="740" width="126" height="32" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="410.0" y="764.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">CrumbleBridge</text>
+<rect x="40" y="840" width="198" height="140" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="139.0" y="860.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1d1c2a">«enumeration»</text>
+<text x="139.0" y="878.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">Biome</text>
+<line x1="40" y1="884" x2="238" y2="884" stroke="#1d1c2a" stroke-width="1"/>
+<text x="48.0" y="900.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">MEADOW</text>
+<text x="48.0" y="916.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">CANOPY</text>
+<text x="48.0" y="932.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">TERRACE</text>
+<text x="48.0" y="948.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">VOLCANIC</text>
+<line x1="40" y1="960" x2="238" y2="960" stroke="#1d1c2a" stroke-width="1"/>
+<text x="48.0" y="976.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a" text-decoration="underline">~ at(column : int) : Biome</text>
+<rect x="1030" y="740" width="84" height="48" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="1072.0" y="760.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1d1c2a">«record»</text>
+<text x="1072.0" y="778.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">Rect</text>
+<rect x="560" y="600" width="492" height="108" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="806.0" y="624.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">CollisionSystem</text>
+<line x1="560" y1="628" x2="1052" y2="628" stroke="#1d1c2a" stroke-width="1"/>
+<line x1="560" y1="640" x2="1052" y2="640" stroke="#1d1c2a" stroke-width="1"/>
+<text x="568.0" y="656.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a" text-decoration="underline">~ move(actor : Actor, level : Level) : void</text>
+<text x="568.0" y="672.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a" text-decoration="underline">~ resolveEnemies(player : Player, previousPlayer : Rect,</text>
+<text x="568.0" y="688.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">      approachSpeed : double, enemies : List&lt;EnemyMotion&gt;) : boolean</text>
+<text x="568.0" y="704.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a" text-decoration="underline">- stomp(player : Player, target : Stompable) : void</text>
+<rect x="1200" y="560" width="233" height="252" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="1316.5" y="580.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1d1c2a">«abstract»</text>
+<text x="1316.5" y="598.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="italic" text-anchor="middle" fill="#1d1c2a">Actor</text>
+<line x1="1200" y1="604" x2="1433" y2="604" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1208.0" y="620.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- x : double</text>
+<text x="1208.0" y="636.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- y : double</text>
+<text x="1208.0" y="652.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- width : int</text>
+<text x="1208.0" y="668.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- height : int</text>
+<text x="1208.0" y="684.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- velocityX : double</text>
+<text x="1208.0" y="700.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- velocityY : double</text>
+<text x="1208.0" y="716.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- grounded : boolean</text>
+<text x="1208.0" y="732.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- gravityDirection : int</text>
+<line x1="1200" y1="744" x2="1433" y2="744" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1208.0" y="760.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ bounds() : Rect</text>
+<text x="1208.0" y="776.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ centerX() : double</text>
+<text x="1208.0" y="792.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ applyGravity() : void</text>
+<text x="1208.0" y="808.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ launch(speed : double) : void</text>
+<rect x="1550" y="560" width="289" height="108" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="1694.5" y="580.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1d1c2a">«interface»</text>
+<text x="1694.5" y="598.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">Stompable</text>
+<line x1="1550" y1="604" x2="1839" y2="604" stroke="#1d1c2a" stroke-width="1"/>
+<line x1="1550" y1="616" x2="1839" y2="616" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1558.0" y="632.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">+ canBeStomped() : boolean</text>
+<text x="1558.0" y="648.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">+ onStomp() : void</text>
+<text x="1558.0" y="664.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">+ bounceStomper(player : Player) : void</text>
+<rect x="560" y="900" width="639" height="188" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="879.5" y="924.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">Player</text>
+<line x1="560" y1="928" x2="1199" y2="928" stroke="#1d1c2a" stroke-width="1"/>
+<text x="568.0" y="944.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a" text-decoration="underline">~ MAX_HEALTH : int = 3</text>
+<text x="568.0" y="960.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- health : int</text>
+<text x="568.0" y="976.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- immunityTicks : int</text>
+<text x="568.0" y="992.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- featherTicks : int</text>
+<text x="568.0" y="1008.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- shield : boolean</text>
+<line x1="560" y1="1020" x2="1199" y2="1020" stroke="#1d1c2a" stroke-width="1"/>
+<text x="568.0" y="1036.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ updateControls(direction : int, jumpPressed : boolean, jumpHeld : boolean) : JumpAction</text>
+<text x="568.0" y="1052.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ takeDamage(sourceCenter : double) : boolean</text>
+<text x="568.0" y="1068.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ bounce(enemyTop : double) : void</text>
+<text x="568.0" y="1084.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ bossBounce(bossTop : double, bossCenterX : double) : void</text>
+<rect x="1350" y="900" width="429" height="284" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="1564.5" y="920.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1d1c2a">«abstract»</text>
+<text x="1564.5" y="938.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="italic" text-anchor="middle" fill="#1d1c2a">Enemy</text>
+<line x1="1350" y1="944" x2="1779" y2="944" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1358.0" y="960.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- defeated : boolean</text>
+<text x="1358.0" y="976.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- direction : int</text>
+<text x="1358.0" y="992.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- left : double</text>
+<text x="1358.0" y="1008.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- right : double</text>
+<line x1="1350" y1="1020" x2="1779" y2="1020" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1358.0" y="1036.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1d1c2a">~ updateBehavior() : void</text>
+<text x="1358.0" y="1052.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1d1c2a">~ spriteFrame(tick : long) : int</text>
+<text x="1358.0" y="1068.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1d1c2a">~ sprite() : SpriteSpec</text>
+<text x="1358.0" y="1084.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ reactToPlayer(player : Player, field : SporeField) : void</text>
+<text x="1358.0" y="1100.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ usesGravity() : boolean</text>
+<text x="1358.0" y="1116.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ hurtFlashing() : boolean</text>
+<text x="1358.0" y="1132.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ kicksUpDust() : boolean</text>
+<text x="1358.0" y="1148.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">+ canBeStomped() : boolean</text>
+<text x="1358.0" y="1164.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">+ onStomp() : void</text>
+<text x="1358.0" y="1180.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">+ bounceStomper(player : Player) : void</text>
+<rect x="1840" y="960" width="142" height="188" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="1911.0" y="980.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1d1c2a">«record»</text>
+<text x="1911.0" y="998.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">SpriteSpec</text>
+<line x1="1840" y1="1004" x2="1982" y2="1004" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1848.0" y="1020.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">sheet : Sheet</text>
+<text x="1848.0" y="1036.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">width : int</text>
+<text x="1848.0" y="1052.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">height : int</text>
+<text x="1848.0" y="1068.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">onGround : boolean</text>
+<text x="1848.0" y="1084.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">facing : Facing</text>
+<text x="1848.0" y="1100.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">trailBack : int</text>
+<text x="1848.0" y="1116.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">trailLag : double</text>
+<text x="1848.0" y="1132.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">offsetX : int</text>
+<line x1="1840" y1="1144" x2="1982" y2="1144" stroke="#1d1c2a" stroke-width="1"/>
+<rect x="903" y="1260" width="191" height="108" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="998.5" y="1284.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">WalkerEnemy</text>
+<line x1="903" y1="1288" x2="1094" y2="1288" stroke="#1d1c2a" stroke-width="1"/>
+<text x="911.0" y="1304.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- state : State</text>
+<line x1="903" y1="1316" x2="1094" y2="1316" stroke="#1d1c2a" stroke-width="1"/>
+<text x="911.0" y="1332.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ updateBehavior() : void</text>
+<text x="911.0" y="1348.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ kicksUpDust() : boolean</text>
+<text x="911.0" y="1364.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ sprite() : SpriteSpec</text>
+<rect x="1110" y="1260" width="191" height="92" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="1205.5" y="1284.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">HopperEnemy</text>
+<line x1="1110" y1="1288" x2="1301" y2="1288" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1118.0" y="1304.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- waitTicks : int</text>
+<line x1="1110" y1="1316" x2="1301" y2="1316" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1118.0" y="1332.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ updateBehavior() : void</text>
+<text x="1118.0" y="1348.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ sprite() : SpriteSpec</text>
+<rect x="1317" y="1260" width="191" height="92" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="1412.5" y="1284.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">PuffPlant</text>
+<line x1="1317" y1="1288" x2="1508" y2="1288" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1325.0" y="1304.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- gatePlant : boolean</text>
+<line x1="1317" y1="1316" x2="1508" y2="1316" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1325.0" y="1332.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ updateBehavior() : void</text>
+<text x="1325.0" y="1348.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ sprite() : SpriteSpec</text>
+<rect x="1524" y="1260" width="191" height="92" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="1619.5" y="1284.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">SwoopBirdEnemy</text>
+<line x1="1524" y1="1288" x2="1715" y2="1288" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1532.0" y="1304.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- state : State</text>
+<line x1="1524" y1="1316" x2="1715" y2="1316" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1532.0" y="1332.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ updateBehavior() : void</text>
+<text x="1532.0" y="1348.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ sprite() : SpriteSpec</text>
+<rect x="1731" y="1260" width="191" height="108" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="1826.5" y="1284.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">BeamSentinelEnemy</text>
+<line x1="1731" y1="1288" x2="1922" y2="1288" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1739.0" y="1304.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- chargeTicks : int</text>
+<line x1="1731" y1="1316" x2="1922" y2="1316" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1739.0" y="1332.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ updateBehavior() : void</text>
+<text x="1739.0" y="1348.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ chargeRatio() : double</text>
+<text x="1739.0" y="1364.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ sprite() : SpriteSpec</text>
+<rect x="1938" y="1260" width="289" height="252" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="2082.5" y="1280.0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1d1c2a">«abstract»</text>
+<text x="2082.5" y="1298.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="italic" text-anchor="middle" fill="#1d1c2a">BossEnemy</text>
+<line x1="1938" y1="1304" x2="2227" y2="1304" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1946.0" y="1320.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- title : String</text>
+<text x="1946.0" y="1336.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- maxHp : int</text>
+<text x="1946.0" y="1352.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- hp : int</text>
+<text x="1946.0" y="1368.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- hurtTicks : int</text>
+<line x1="1938" y1="1380" x2="2227" y2="1380" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1946.0" y="1396.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ enraged() : boolean</text>
+<text x="1946.0" y="1412.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">+ canBeStomped() : boolean</text>
+<text x="1946.0" y="1428.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">+ onStomp() : void</text>
+<text x="1946.0" y="1444.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">+ bounceStomper(player : Player) : void</text>
+<text x="1946.0" y="1460.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ hurtFlashing() : boolean</text>
+<text x="1946.0" y="1476.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ resetAttack() : void</text>
+<text x="1946.0" y="1492.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1d1c2a">~ onDamaged() : void</text>
+<text x="1946.0" y="1508.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1d1c2a">~ resetBossState() : void</text>
+<rect x="1780" y="1570" width="191" height="124" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="1875.5" y="1594.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">StagKingBoss</text>
+<line x1="1780" y1="1598" x2="1971" y2="1598" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1788.0" y="1614.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- state : State</text>
+<line x1="1780" y1="1626" x2="1971" y2="1626" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1788.0" y="1642.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ onDamaged() : void</text>
+<text x="1788.0" y="1658.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ resetBossState() : void</text>
+<text x="1788.0" y="1674.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ kicksUpDust() : boolean</text>
+<text x="1788.0" y="1690.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ sprite() : SpriteSpec</text>
+<rect x="1987" y="1570" width="191" height="108" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="2082.5" y="1594.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">SolarValkyrieBoss</text>
+<line x1="1987" y1="1598" x2="2178" y2="1598" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1995.0" y="1614.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- state : State</text>
+<line x1="1987" y1="1626" x2="2178" y2="1626" stroke="#1d1c2a" stroke-width="1"/>
+<text x="1995.0" y="1642.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ onDamaged() : void</text>
+<text x="1995.0" y="1658.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ resetBossState() : void</text>
+<text x="1995.0" y="1674.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ sprite() : SpriteSpec</text>
+<rect x="2194" y="1570" width="191" height="108" fill="#ffffff" stroke="#1d1c2a" stroke-width="1.3"/>
+<text x="2289.5" y="1594.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1d1c2a">EmberDragonBoss</text>
+<line x1="2194" y1="1598" x2="2385" y2="1598" stroke="#1d1c2a" stroke-width="1"/>
+<text x="2202.0" y="1614.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">- state : State</text>
+<line x1="2194" y1="1626" x2="2385" y2="1626" stroke="#1d1c2a" stroke-width="1"/>
+<text x="2202.0" y="1642.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ onDamaged() : void</text>
+<text x="2202.0" y="1658.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ resetBossState() : void</text>
+<text x="2202.0" y="1674.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">~ sprite() : SpriteSpec</text>
+<rect x="40" y="1180" width="640" height="330" fill="#fff" stroke="#b9c7c0"/>
+<text x="54.0" y="1204.0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" font-style="normal" text-anchor="start" fill="#1d1c2a">Skygarden class diagram: how to read it (UML notation)</text>
+<polyline points="60.0,1236.0 160.0,1236.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="160.0,1236.0 147.4,1229.9 147.4,1242.1" fill="#fff" stroke="#33414a" stroke-width="1.3"/>
+<text x="176.0" y="1240.0" font-family="Segoe UI, sans-serif" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">Inheritance (generalization): child extends parent</text>
+<polyline points="60.0,1266.0 160.0,1266.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polygon points="160.0,1266.0 147.4,1259.9 147.4,1272.1" fill="#fff" stroke="#33414a" stroke-width="1.3"/>
+<text x="176.0" y="1270.0" font-family="Segoe UI, sans-serif" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">Realization: class implements an interface</text>
+<polyline points="60.0,1296.0 160.0,1296.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polygon points="60.0,1296.0 67.0,1299.8 76.0,1296.0 67.0,1292.2" fill="#33414a" stroke="#33414a"/>
+<text x="176.0" y="1300.0" font-family="Segoe UI, sans-serif" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">Composition: owner creates and keeps the part (numbers = multiplicity)</text>
+<polyline points="60.0,1326.0 160.0,1326.0" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<polyline points="150.0,1321.5 160.0,1326.0 150.0,1330.5" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="176.0" y="1330.0" font-family="Segoe UI, sans-serif" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">Association: keeps a reference to another class</text>
+<polyline points="60.0,1356.0 160.0,1356.0" fill="none" stroke="#33414a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="150.0,1351.5 160.0,1356.0 150.0,1360.5" fill="none" stroke="#33414a" stroke-width="1.3"/>
+<text x="176.0" y="1360.0" font-family="Segoe UI, sans-serif" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">Dependency: only calls or receives the other class</text>
+<text x="60.0" y="1392.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">-  private    +  public    #  protected    ~  package (inside skygarden only)</text>
+<text x="60.0" y="1414.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1d1c2a">Italic class or method = abstract</text>
+<text x="60.0" y="1436.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a" text-decoration="underline">Underlined member = static</text>
+<text x="60.0" y="1458.0" font-family="Consolas, monospace" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#1d1c2a">Format: name : Type   and   method(param : Type) : ReturnType</text>
+<text x="60.0" y="1480.0" font-family="Segoe UI, sans-serif" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#5f7a70">Classes shown by name only have their details hidden (35 types in total).</text>
+</svg>

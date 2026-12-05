@@ -1,0 +1,7 @@
+# Copyrighted reference PDFs: kept locally and in the submission zip, not published here.
+07-References/*.pdf
+
+# Build output from build.ps1
+Skygarden-Project/build/
+Skygarden-Project/dist/
+*.class
