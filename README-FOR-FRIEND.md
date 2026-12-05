@@ -10,6 +10,7 @@
 
 ```text
 (repo)
+├── README.md                 หน้าแรกของ repo บน GitHub (ไม่ส่ง)
 ├── README-FOR-FRIEND.md      ไฟล์นี้ (ไม่ส่ง)
 └── Skygarden-Project/        งานที่ส่งทั้งหมดอยู่ในโฟลเดอร์นี้
     ├── README.md             ข้อ 2 คู่มืออธิบายการทำงาน
