@@ -364,7 +364,7 @@ public final class GameAcceptance {
             }
         }
 
-        // 2. Boss Arena combat AI: dodge incoming projectiles/charges and stomp boss head!
+        // 2. Boss Arena bot logic: dodge incoming projectiles/charges and stomp boss head!
         BossEnemy boss = level.activeBoss();
         if (boss != null && !boss.defeated()) {
             fightBoss(level, player, boss);
