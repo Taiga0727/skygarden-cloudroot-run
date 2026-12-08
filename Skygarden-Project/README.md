@@ -1,5 +1,7 @@
 # Skygarden: Cloudroot Run
 
+ซอร์สโค้ด: https://github.com/Taiga0727/skygarden-cloudroot-run
+
 เกมแพลตฟอร์ม 2D สไตล์ Botanical Art Nouveau Pixel Art เขียนด้วย **Java 17 & Swing** (พร้อมระบบเสียงเพลง BGM + SFX สังเคราะห์ในตัว ไม่ต้องลงไลบรารีเพิ่ม) ผู้เล่นรับบทหุ่นยนต์ช่างสวนตัวน้อย ออกผจญภัยข้าม 4 ภูมิประเทศ ปราบ 3 บอสใหญ่ และพิชิต **มังกรพ่นไฟ Emberroot Dragon** เพื่อช่วย **เจ้าหญิงฟลอร่า (Princess Flora)**
 
 ![Gameplay Meadow](docs/images/screenshots/gameplay-meadow.png)

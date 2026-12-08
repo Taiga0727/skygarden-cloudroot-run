@@ -5,3 +5,6 @@ Skygarden-Project/references/*.pdf
 Skygarden-Project/build/
 Skygarden-Project/dist/
 *.class
+
+# Team-only notes, kept locally
+README-FOR-FRIEND.md
