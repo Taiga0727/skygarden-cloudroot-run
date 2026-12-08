@@ -68,7 +68,8 @@ java -jar .\dist\skygarden.jar
 ```text
 skygarden-cloudroot-run/
 ├── README.md                 หน้านี้
-├── README-FOR-FRIEND.md      คู่มือสำหรับสมาชิกกลุ่ม (สถานะงานที่ต้องส่ง + prompt ช่วยทำรูปเล่ม)
+├── report/                   รายงานโครงงาน (PDF)
+├── slides/                   สไลด์นำเสนอ (PPTX ผ่าน Git LFS และ PDF)
 └── Skygarden-Project/        ตัวโปรเจกต์ที่ส่งอาจารย์
     ├── README.md             คู่มือฉบับเต็ม: วิธีเล่น ระบบในเกม และโครงสร้าง OOP
     ├── src/skygarden/        ซอร์สโค้ด Java (35 ไฟล์)
